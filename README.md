@@ -11,10 +11,10 @@ Portabilidade nativa para PC.
 ## Status
 
 <!-- status:inicio -->
-**Progresso estimado: 19%**
+**Progresso estimado: 22%**
 
 ```
-[████░░░░░░░░░░░░░░░░]  19%
+[████░░░░░░░░░░░░░░░░]  22%
 ```
 <!-- status:fim -->
 
