@@ -6,6 +6,8 @@
 
 Portabilidade nativa para PC.
 
+> 🔒 Os arquivos do projeto são privados no momento e serão disponibilizados em uma etapa futura.
+
 ## Status
 
 <!-- status:inicio -->
