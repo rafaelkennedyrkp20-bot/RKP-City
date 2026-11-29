@@ -8,11 +8,13 @@ Portabilidade nativa para PC.
 
 ## Status
 
+<!-- status:inicio -->
 **Progresso estimado: 12%**
 
 ```
 [██░░░░░░░░░░░░░░░░░░]  12%
 ```
+<!-- status:fim -->
 
 ## Tecnologia
 
